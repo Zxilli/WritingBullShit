@@ -6,7 +6,7 @@
   đã bao lâu rồi nhỉ? chắc đến mình cũng không rõ nữa .<br>
   được hơn năm từ khi mình có một thứ gọi là mối quan hệ yêu đương. được hơn hai tháng từ khi mình tìm cho cái thể xác này lối thoát . chắc zach vẫn còn kẹt lại với những lời 'tớ yêu em hơn mọi thứ' , vẫn còn nhung nhớ những tối với lời ca của người ấy , mà dù có là gì cũng chẳng quan trong nữa rồi nhỉ ? <br>
   mình hiểu zach, còn chật vật với những xúc cảm khôn nguôi, với cái mặt nạ trước cuộc sống rằng mọi thứ đều đang chạy theo đúng cái quỹ đạo của nó cho dù mọi thứ đang lệch khỏi tầm với.<br>
-  nhưng sao phải vậy? vốn cuộc sống nó tệ sẵn rồi . nó bắt mình cầm cự với bao nhiêu u uất, với bao nhiêu dằn vặt chỉ để hái được chút mật ngọt từ những nụ oải hương vốn chẳng phải của riêng mình . nhưng nó cũng tốt với mình lắm zach ạ , nó lấy đi của đóa oải hương u sầu rồi đem mình đến cái chốn ấm êm của lưu ly. <br>
+  nhưng sao phải vậy? vốn cuộc sống nó tệ sẵn rồi . nó bắt mình cầm cự với bao nhiêu u uất, với bao nhiêu dằn vặt chỉ để hái được chút mật ngọt từ những nụ oải hương vốn chẳng phải của riêng mình , vốn nó vậy rồi thì tại sao lại cố? và vốn nó cũng tốt với mình nữa zach ạ , nó lấy đi của đóa oải hương u sầu rồi đem mình đến cái chốn ấm êm của lưu ly. <br>
   mà lưu ly ấy, nó đẹp lắm. đẹp hơn tất cả những đóa oải hương kia. <br>
   không có những 'hồng' như cách ta từng yêu với người ấy . cái vẻ đẹp ấy là sự kết tinh của những tình thương ngây ngốc nhất của một con người, vượt qua mọi thứ được định nghĩa bởi người đời , hơn những kẻ tri kỉ , hơn những lời hứa đơn thuần , hơn cả sự trao đi không lí do của những người gắn kết với nhau bằng hai chữ ruột thịt. và đủ ấm để sưởi ấm lại một linh hồn mình đã ngỡ rằng đã chết cóng .
   <br>
