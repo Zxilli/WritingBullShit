@@ -18,8 +18,7 @@
 <summary> 2. Christmas tree (wip) </summary>
 <Br>
  giáng sinh , lấp lánh , sặc sỡ <br>
-     dòng chữ , lá thư , chứa tâm tư một tâm hồn <br>
+     mình , thư , chữ và bạn . <br>
 <br>  
- 
- 
+ vậy là lại giáng sinh rồi, lại một năm nữa mình ở với bạn đúng không nhỉ?
   
