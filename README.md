@@ -20,5 +20,6 @@
  giáng sinh , lấp lánh , sặc sỡ <br>
      mình , thư , chữ và bạn . <br>
 <br>  
- vậy là lại giáng sinh rồi, lại một năm nữa mình ở với bạn đúng không nhỉ?
-  
+ vậy là lại giáng sinh rồi, lại một năm nữa mình ở với bạn đúng không nhỉ? <br>
+ năm qua chẳng lộng lẫy , chẳng xa hoa như cách ta nghĩ . nhưng nó khiến mình nghĩ lại thật nhiều . <br>
+  đã bao điều mình bỏ lỡ , 
