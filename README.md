@@ -14,5 +14,5 @@
   mình ổn rồi zach ạ, không còn phải dằn vặt mình vì 'em chưa đủ an toàn nữa' , chẳng phải nhún nhường cho những lời khen nữa. giờ mình an toàn rồi. không còn kẹt trong cái 'buồng giam' ấy nữa . giờ mình có người mình tin tưởng , chỗ dựa tinh thần. những người mình có thể vừa yếu đuối , nhưng cũng vừa mạnh mẽ để bảo vệ họ . mình đang ở nơi mình coi là nhà, nơi mà đêm đêm vẫn có những tin nhắn của những người quý mình bởi vì mình xuất hiện trong cuộc đời họ hiện lên, là những câu chuyện của những người mình yêu thương được giải tỏa với mình và mọi người. mọi thứ cứ như một giấc mơ thật đẹp, như thể mình đang ngủ thật sâu trong cái mộng của mình , trong cái tình thương từ những kẻ không quen biết nhưng thân thiết như người nhà , như những người thực sự hiểu nhau hơn gì hết .  mình thấy tự hào về bản thân bây giờ lắm zach , mình tự hào vì mình là một người em , một người anh chị , một người lắng nghe , một người nói với con người đúng chứ không phải 'em'nữa.
   <br> và zach cũng phải thế nhé, phải yêu cái cuộc sống này. phải yêu quý và nâng niu họ thật tốt nhé.
 </details>
-<details>
+
 
